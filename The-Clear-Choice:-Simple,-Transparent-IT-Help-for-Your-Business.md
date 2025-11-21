@@ -1,4 +1,4 @@
-_**IT Consulting Services give small businesses the expert tech help they need without the high cost of a full-time staff. An IT Consulting and Services Company like ACCOTEQ will help businesses make smart choices about software, protect their networks from hackers and viruses, and fix computer problems fast. This outside help assures that all of the business's technology is running smoothly, which lets the owner put his focus on growing his company. **_
+_**IT Consulting Services give small businesses the expert tech help they need without the high cost of a full-time staff. An IT Consulting and Services Company like ACCOTEQ will help businesses make smart choices about software, protect their networks from hackers and viruses, and fix computer problems fast. This outside help assures that all of the business's technology is running smoothly, which lets the owner put his focus on growing his company.**_
 
 <img width="500" height="500" alt="imgi_3_image-box1-jpg" src="https://github.com/user-attachments/assets/f5fe6c90-c3a6-4e32-9920-7bbd9bd34683" />
 
